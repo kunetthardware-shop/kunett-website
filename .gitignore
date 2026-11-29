@@ -1,1 +1,4 @@
 *.zip
+assets/KUNETT_Catalogue.pdf
+.DS_Store
+*/.DS_Store
