@@ -6,6 +6,7 @@
 
 // Candidate priority
 $priorityFiles = [
+    'kunett_blog_kitchen_update.zip',
     'kunett_catalogue_update.zip',
     'kunett_website_complete_restore.zip',
     'kunett_assets_images_only.zip',
