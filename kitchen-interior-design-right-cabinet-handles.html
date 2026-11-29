@@ -1593,7 +1593,176 @@
         color: #18181B;
     }
 
-</style>
+
+    /* Ultra-Scannable Editorial Styles */
+    .section-header-wrap {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 48px;
+        margin-bottom: 18px;
+    }
+    .section-num-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: var(--obsidian);
+        color: #D4AF37;
+        font-family: var(--font-display);
+        font-size: 15px;
+        font-weight: 700;
+        flex-shrink: 0;
+        border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .section-h2-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--obsidian);
+        line-height: 1.3;
+    }
+    .scan-card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+        margin: 20px 0 28px 0;
+    }
+    .scan-card {
+        background: #FFFFFF;
+        border: 1px solid #E5E7EB;
+        border-radius: 16px;
+        padding: 20px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .scan-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+        border-color: #D1D5DB;
+    }
+    .scan-card-top {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+    .scan-card-title {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--obsidian);
+        margin: 0;
+    }
+    .scan-card-desc {
+        font-size: 13px;
+        line-height: 1.55;
+        color: #4B5563;
+        margin: 0;
+    }
+    .color-swatch-dot {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        border: 2px solid #FFFFFF;
+        box-shadow: 0 0 0 1px #D1D5DB;
+        display: inline-block;
+        flex-shrink: 0;
+    }
+    .bullet-item-box {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 18px;
+        background: #F9FAFB;
+        border: 1px solid #F3F4F6;
+        border-radius: 12px;
+        margin-bottom: 10px;
+    }
+    .bullet-icon-check {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #DCFCE7;
+        color: #15803d;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+        font-size: 11px;
+        font-weight: 700;
+    }
+    .bullet-icon-num {
+        width: 22px;
+        height: 22px;
+        border-radius: 6px;
+        background: #EEF2F6;
+        color: var(--obsidian);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+        font-size: 11px;
+        font-weight: 700;
+    }
+    .bullet-content-wrap {
+        font-size: 13px;
+        line-height: 1.55;
+        color: #374151;
+    }
+    .bullet-title-lead {
+        font-weight: 700;
+        color: var(--obsidian);
+        display: inline;
+    }
+    .mistake-box {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 16px 20px;
+        background: #FFFBEB;
+        border: 1px solid #FDE68A;
+        border-left: 5px solid #F59E0B;
+        border-radius: 12px;
+        margin-bottom: 12px;
+    }
+    .mistake-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        color: #92400E;
+    }
+    .mistake-fix {
+        font-size: 13px;
+        color: #78350F;
+        line-height: 1.5;
+        margin: 0;
+    }
+    .quick-summary-pill-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 16px 0 24px 0;
+    }
+    .quick-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        background: #F3F4F6;
+        border-radius: 9999px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #374151;
+    }
+
+    </style>
 </head>
 <body>
 
@@ -1888,244 +2057,411 @@
             <!-- Main Editorial Content -->
             <article class="article-body">
                 
-                <!-- Executive Summary Callout -->
-                <div class="callout-box">
-                    <div class="callout-title">
-                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                        <span>Executive Takeaway for Interior Designers &amp; Homeowners</span>
+                <!-- 30-Second Quick Scan Banner -->
+                <div class="callout-box" style="border-left: 4px solid #D4AF37; background: #FAF9F6; margin-bottom: 28px;">
+                    <div class="callout-title" style="color: var(--obsidian); font-size: 15px; font-weight: 700;">
+                        <svg width="18" height="18" fill="none" stroke="#D4AF37" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        <span>30-Second Executive Summary for Architects &amp; Homeowners</span>
                     </div>
-                    <p style="margin: 0; font-size: 14px; line-height: 1.6; color: var(--charcoal);">
-                        When planning modern kitchen interior design, cabinet handles are often left as an afterthought. However, hardware represents the primary physical point of touch in the kitchen and directly dictates shutter clearances, visual proportion, and operational longevity. Specifying solid 6063-T5 aluminium profile handles early in the cabinet design stage ensures seamless integration, eliminates installation conflicts, and transforms modular cabinetry into a high-end architectural statement.
+                    <p style="margin: 0 0 12px 0; font-size: 13px; line-height: 1.6; color: #4B5563;">
+                        Cabinet handles are the <strong>#1 physical touchpoint</strong> in kitchen interior design. They establish your cabinet character, dictate shutter clearance, and ensure daily cooking ergonomics:
                     </p>
+                    <div class="quick-summary-pill-bar" style="margin: 0;">
+                        <span class="quick-pill">⏱️ <strong>Rule 1:</strong> Select during design stage (not at the end)</span>
+                        <span class="quick-pill">📏 <strong>Rule 2:</strong> Match handle length to shutter width</span>
+                        <span class="quick-pill">🎨 <strong>Rule 3:</strong> 1 primary finish + max 1 accent</span>
+                        <span class="quick-pill">🛡️ <strong>Rule 4:</strong> Insist on 6063-T5 solid aluminium</span>
+                    </div>
                 </div>
 
-                <p>When planning a <strong>kitchen interior design</strong>, homeowners and interior designers usually focus on the cabinet layout, countertop materials, backsplash, storage space and colour combinations. However, one important element often receives attention only towards the end of the process: <strong>kitchen cabinet handles</strong>.</p>
-
-                <p>Although handles occupy a relatively small surface area, they heavily influence the entire appearance of a kitchen. The right handle can make simple cabinets look elegant, create a more modern appearance, and improve everyday cooking convenience.</p>
-
-                <p>So, when planning a modern kitchen interior design, should handles really be considered just a finishing accessory? Let's explore why thoughtful handle selection deserves an important place in every kitchen design project from day one.</p>
-
                 <!-- Section 1 -->
-                <h2 id="section-1-importance-of-details">1. Understanding the Importance of Details in Kitchen Interior Design</h2>
-                <p>Modern kitchen interior design is all about creating a balance between appearance and functionality. Every element should complement the overall space, from the cabinet finish to the smallest hardware component.</p>
+                <div class="section-header-wrap" id="section-1-importance-of-details">
+                    <span class="section-num-badge">01</span>
+                    <h2 class="section-h2-title">Importance of Details in Kitchen Interior Design</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    A luxury kitchen is never defined by expensive quartz countertops alone &mdash; it is the <strong>harmony of proportions, lighting, and tactile details</strong> that completes the space.
+                </p>
 
-                <p>Consider two kitchens with identical cabinet colours and layouts. One features simple, well-coordinated aluminium profile handles, while the other uses handles that do not complement the cabinet design.</p>
+                <div class="scan-card-grid">
+                    <div class="scan-card">
+                        <div class="scan-card-top">
+                            <span style="font-size: 18px;">✨</span>
+                            <h4 class="scan-card-title">Visual Identity</h4>
+                        </div>
+                        <p class="scan-card-desc">Two kitchens with identical cabinets look radically different: one with tailored profile handles looks high-end contemporary; mismatched handles make it look fragmented.</p>
+                    </div>
 
-                <p>Even though the basic furniture remains the same, the overall visual impression can be completely different. This is where hardware selection becomes critical.</p>
+                    <div class="scan-card">
+                        <div class="scan-card-top">
+                            <span style="font-size: 18px;">📐</span>
+                            <h4 class="scan-card-title">Cabinet Rhythm</h4>
+                        </div>
+                        <p class="scan-card-desc">Handles define the geometric datum lines across drawers, overhead flaps, and tall pantry towers, establishing visual balance across all elevations.</p>
+                    </div>
 
-                <p>Kitchen handles help establish the visual character of cabinets. Depending on their shape, size, placement and finish, they can create a minimalist, contemporary, luxurious or traditional appearance.</p>
-
-                <div class="spec-highlight-card">
-                    <h4 style="margin: 0 0 8px 0; font-size: 14px; font-weight: 700; color: var(--obsidian);">Architectural Principle: Visual Harmony in Cabinetry</h4>
-                    <p style="margin: 0; font-size: 13px; line-height: 1.6; color: var(--charcoal-mute);">
-                        A well-designed kitchen is not simply about adding more decorative elements. It is about selecting the right details that work together seamlessly &mdash; ensuring cabinet lines, grain patterns, and metallic hardware accents reinforce a singular design language.
-                    </p>
+                    <div class="scan-card">
+                        <div class="scan-card-top">
+                            <span style="font-size: 18px;">🖐️</span>
+                            <h4 class="scan-card-title">Tactile Touchpoint</h4>
+                        </div>
+                        <p class="scan-card-desc">You touch kitchen handles 40+ times daily. A solid, precision-milled hand-feel provides immediate subconscious confirmation of overall interior quality.</p>
+                    </div>
                 </div>
 
                 <!-- Section 2 -->
-                <h2 id="section-2-select-during-design-stage">2. Why Kitchen Handles Should Be Selected During the Design Stage</h2>
-                <p>One common approach in kitchen planning is to finalise the cabinets first and select handles after the furniture work is completed. However, this can create unnecessary design limitations and costly rework.</p>
+                <div class="section-header-wrap" id="section-2-select-during-design-stage">
+                    <span class="section-num-badge">02</span>
+                    <h2 class="section-h2-title">Why Select Handles During the Initial Design Stage?</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    The most common mistake in modular kitchens is choosing hardware <em>after</em> furniture fabrication. Planning handles early coordinates 5 critical engineering factors:
+                </p>
 
-                <p>For example, if you are planning a handleless-looking modular kitchen and later decide to install continuous <a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">aluminium profile handles</a> (G-profiles or J-pulls), the cabinet construction may need specific modifications to accommodate the selected profile.</p>
+                <div style="margin-bottom: 24px;">
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-num">1</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Shutter Thickness &amp; Rebate Depth:</span> Profile handles (Gola / J-Pull) require exact 18mm&ndash;22mm edge rebates routed into shutters before edge-banding.
+                        </div>
+                    </div>
 
-                <p>Similarly, different handle designs require distinct installation arrangements, CNC routing depths, shutter clearances, and edge-banding adjustments. Considering handles during the initial kitchen interior design stage helps coordinate:</p>
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-num">2</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">CNC Pre-Drilling Accuracy:</span> Specifying CTC hole centers (e.g. 96mm, 128mm, 160mm, 224mm) enables factory CNC drilling without splintering finished laminate.
+                        </div>
+                    </div>
 
-                <ul>
-                    <li><strong>Cabinet dimensions and shutter thickness:</strong> Ensuring 18mm to 22mm shutters have appropriate edge rebates for concealed or profile handles.</li>
-                    <li><strong>Handle placement and alignment:</strong> Guaranteeing horizontal drawer pulls align perfectly with neighboring door handles.</li>
-                    <li><strong>Drawer and cabinet arrangements:</strong> Preventing handle collisions at internal 90-degree corner units and tall pantry junctions.</li>
-                    <li><strong>Installation methods and clearances:</strong> Pre-drilling exact CNC hole centers or routing profile channels before lamination and painting.</li>
-                    <li><strong>Overall colour and material combinations:</strong> Validating that metallic finishes harmonize with sink faucets, appliances, and ambient track lights.</li>
-                </ul>
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-num">3</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">90-Degree Corner Clearance:</span> Prevents adjacent lower drawer handles from colliding when pulled open simultaneously in L-shaped and U-shaped kitchens.
+                        </div>
+                    </div>
 
-                <p>This does not mean handles must always be chosen before the entire kitchen layout. Instead, furniture design and hardware selection should develop together. When both are considered early, the result is more practical, visually consistent and significantly easier to execute.</p>
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-num">4</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Appliance Integration:</span> Coordinates handle clearance next to built-in ovens, dishwashers, and integrated refrigerators.
+                        </div>
+                    </div>
+
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-num">5</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Unified Material Palette:</span> Ensures handle metal tones match sink faucets, track light bezels, and appliance accents before purchases are locked.
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Section 3 -->
-                <h2 id="section-3-choosing-right-handle">3. Choosing the Right Handle for Modern Kitchen Interior Design</h2>
-                <p>Every kitchen has its own design language. Some homeowners prefer a minimal appearance, while others prefer warm wooden finishes or luxurious contemporary interiors. The choice of cabinet handles should complement that direction.</p>
+                <div class="section-header-wrap" id="section-3-choosing-right-handle">
+                    <span class="section-num-badge">03</span>
+                    <h2 class="section-h2-title">5 Signature Handle Finishes for Modern Kitchens</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Scan below to match your interior aesthetic with the ideal handle finish:
+                </p>
 
-                <h3>Black Handles for a Contemporary Kitchen</h3>
-                <p>Black handles are a popular choice for modern kitchen interior design because they create a strong, grounding contrast against lighter cabinet surfaces. They work particularly well with white, beige, light grey, and natural oak wood finishes. Their simple, architectural lines make them suitable for minimalist and urban contemporary kitchen spaces. Explore our <a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">200 Series Black Solid Handles</a> for sleek matte black options.</p>
+                <div class="scan-card-grid">
+                    <!-- Black -->
+                    <div class="scan-card" style="border-top: 3px solid #111111;">
+                        <div class="scan-card-top">
+                            <span class="color-swatch-dot" style="background: #111111;"></span>
+                            <h4 class="scan-card-title">Matte Black</h4>
+                        </div>
+                        <p class="scan-card-desc"><strong>Style:</strong> Bold Contemporary &amp; Minimalist<br>
+                        <strong>Best Cabinet Pairings:</strong> Pure white, beige, light grey, natural oak.<br>
+                        <strong>Visual Impact:</strong> Creates strong geometric lines and contrast.<br>
+                        <strong>Recommended:</strong> <a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">KUNETT 200 Series Black</a></p>
+                    </div>
 
-                <h3>Gold Handles for a Luxurious Kitchen</h3>
-                <p>Gold-finish handles add warmth, luxury, and visual richness to kitchen cabinets. They complement cream, off-white, beige, walnut, deep forest green, and matte navy cabinets. When engineered with micro-anodized brushed surfaces, gold handles create a premium look without being overly ornate or reflective.</p>
+                    <!-- Gold -->
+                    <div class="scan-card" style="border-top: 3px solid #D4AF37;">
+                        <div class="scan-card-top">
+                            <span class="color-swatch-dot" style="background: #D4AF37;"></span>
+                            <h4 class="scan-card-title">Brushed Gold</h4>
+                        </div>
+                        <p class="scan-card-desc"><strong>Style:</strong> Warm Mid-Century &amp; Modern Luxury<br>
+                        <strong>Best Cabinet Pairings:</strong> Walnut, deep green, matte navy, off-white.<br>
+                        <strong>Visual Impact:</strong> Adds warm elegance without flashy glare.<br>
+                        <strong>Recommended:</strong> <a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">KUNETT 300 Series Gold</a></p>
+                    </div>
 
-                <h3>Rose Gold Handles for a Sophisticated Look</h3>
-                <p>Rose gold offers an exquisite balance between modern styling and warm metallic detailing. It works exceptionally well with neutral colour palettes, cashmere tones, and contemporary kitchen interiors, especially when the objective is to create a subtle yet distinctive designer finish.</p>
+                    <!-- Rose Gold -->
+                    <div class="scan-card" style="border-top: 3px solid #B76E79;">
+                        <div class="scan-card-top">
+                            <span class="color-swatch-dot" style="background: #B76E79;"></span>
+                            <h4 class="scan-card-title">Rose Gold</h4>
+                        </div>
+                        <p class="scan-card-desc"><strong>Style:</strong> Sophisticated Boutique Living<br>
+                        <strong>Best Cabinet Pairings:</strong> Cashmere, taupe, soft cream, marble.<br>
+                        <strong>Visual Impact:</strong> Distinctive, subtle metallic warmth.<br>
+                        <strong>Recommended:</strong> <a href="wardrobe-counsil-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">KUNETT 400 Series Rose Gold</a></p>
+                    </div>
 
-                <h3>Stainless Steel Finishes for a Timeless Appearance</h3>
-                <p>Stainless-steel-inspired finishes (such as satin brushed aluminium and natural SS-matt) offer a clean, versatile, and professional look. They naturally coordinate with built-in ovens, stainless steel sinks, and chimney hoods, making them ideal for homeowners who prefer understated and practical kitchen designs.</p>
+                    <!-- Stainless Steel -->
+                    <div class="scan-card" style="border-top: 3px solid #9CA3AF;">
+                        <div class="scan-card-top">
+                            <span class="color-swatch-dot" style="background: #9CA3AF;"></span>
+                            <h4 class="scan-card-title">Satin Stainless</h4>
+                        </div>
+                        <p class="scan-card-desc"><strong>Style:</strong> Timeless &amp; Professional Chef Look<br>
+                        <strong>Best Cabinet Pairings:</strong> Slate grey, black, industrial concrete.<br>
+                        <strong>Visual Impact:</strong> Blends seamlessly with built-in appliances &amp; sinks.<br>
+                        <strong>Recommended:</strong> <a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">KUNETT 200 Series SS-Matt</a></p>
+                    </div>
 
-                <h3>Aluminium Profile Handles for Minimalist Kitchens</h3>
-                <p>Aluminium profile handles are particularly interesting for modern modular kitchen design. Their streamlined appearance creates continuous, uninterrupted cabinet lines while maintaining comfortable, full-width access to drawers and tall pantry shutters. Depending on the profile design (edge-mounted, J-shape, or Gola-integrated), they provide either a subtle integrated look or a bold horizontal aesthetic. Review our dedicated <a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">300 Series Aluminium Profile Handles</a> for technical specifications.</p>
+                    <!-- Aluminium Profiles -->
+                    <div class="scan-card" style="border-top: 3px solid #4B5563; grid-column: 1 / -1;">
+                        <div class="scan-card-top">
+                            <span class="color-swatch-dot" style="background: #4B5563;"></span>
+                            <h4 class="scan-card-title">Continuous Aluminium Edge Profiles (J-Pull / Gola)</h4>
+                        </div>
+                        <p class="scan-card-desc"><strong>Style:</strong> Monolithic Modern Minimalist<br>
+                        <strong>Best Cabinet Pairings:</strong> Handleless modular kitchens, full-height pantry shutters, wide tandem drawers.<br>
+                        <strong>Visual Impact:</strong> Creates uninterrupted horizontal &amp; vertical cabinet datum lines while retaining comfortable full-width grip.<br>
+                        <strong>Recommended:</strong> <a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">KUNETT 300 Series Profiles (Models 301, 305, 311, 319)</a></p>
+                    </div>
+                </div>
 
                 <!-- Section 4 -->
-                <h2 id="section-4-influence-layout-proportions">4. How Cabinet Handles Influence Kitchen Layout and Proportions</h2>
-                <p>A well-planned kitchen interior design depends heavily on visual balance and proportion. The dimensions and positioning of cabinet handles can influence how large, wide, or tall the kitchen appears.</p>
+                <div class="section-header-wrap" id="section-4-influence-layout-proportions">
+                    <span class="section-num-badge">04</span>
+                    <h2 class="section-h2-title">How Handles Influence Layout &amp; Visual Proportions</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Hardware placement acts like visual typography on cabinet elevations:
+                </p>
 
-                <p>For example, long horizontal profile handles installed across wide lower drawers emphasize the width of lower kitchen cabinets, creating an expansive, grounded feel in smaller kitchens. Conversely, continuous vertical handles installed on tall pantry units and integrated refrigerator shutters draw the eye upward, accentuating ceiling height.</p>
+                <div class="scan-card-grid">
+                    <div class="scan-card">
+                        <h4 class="scan-card-title" style="color: #1E40AF;">↔️ Horizontal Pulls (Lower Units)</h4>
+                        <p class="scan-card-desc" style="margin-top: 8px;">Installed on deep pots-and-pans drawers. Emphasizes cabinet width and makes compact modular kitchens feel visibly wider and grounded.</p>
+                    </div>
 
-                <p>Similarly, consistently aligned handles create a sense of geometric order across multiple cabinet shutters. Before finalising your kitchen cabinet design, it is worth considering:</p>
+                    <div class="scan-card">
+                        <h4 class="scan-card-title" style="color: #065F46;">↕️ Vertical Pulls (Tall Units)</h4>
+                        <p class="scan-card-desc" style="margin-top: 8px;">Installed on floor-to-ceiling pantry shutters and refrigerator columns. Draws the eye upward and accentuates ceiling height.</p>
+                    </div>
 
-                <ol>
-                    <li><strong>Orientation:</strong> Whether horizontal drawer pulls or vertical door handles best suit the overall cabinet rhythm.</li>
-                    <li><strong>Dimension scaling:</strong> Whether handle lengths complement shutter widths (e.g. using 8&quot; to 12&quot; handles on standard drawers, and 18&quot; to 48&quot; continuous pulls on full-height pantry doors).</li>
-                    <li><strong>Visual alignment:</strong> Whether handle placement maintains a continuous datum line across adjacent drawers and appliances.</li>
-                    <li><strong>Profile compatibility:</strong> Whether the selected profile depth is compatible with the shutter construction and corner clearance requirements.</li>
-                </ol>
+                    <div class="scan-card">
+                        <h4 class="scan-card-title" style="color: #7C2D12;">📐 Proportional Scaling</h4>
+                        <p class="scan-card-desc" style="margin-top: 8px;">Avoid standard 4" handles everywhere. Use 6"&ndash;8" on standard drawers, 12"&ndash;18" on wide pot drawers, and 24"&ndash;48" continuous profiles on tall units.</p>
+                    </div>
+                </div>
 
                 <!-- Section 5 -->
-                <h2 id="section-5-functionality-hardware-selection">5. Functionality: The Most Important Part of Kitchen Hardware Selection</h2>
-                <p>A kitchen is one of the busiest, most demanding spaces in any home. Cabinets and drawers are opened and closed dozens of times throughout the day with wet, oily, or floured hands, making handles the most frequently used hardware component.</p>
+                <div class="section-header-wrap" id="section-5-functionality-hardware-selection">
+                    <span class="section-num-badge">05</span>
+                    <h2 class="section-h2-title">Functionality: The 5 Non-Negotiable Standards</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Always check these 5 functional factors before placing a wholesale order:
+                </p>
 
-                <p>A handle should not only look attractive in photographs but also feel comfortable and function reliably over decades. Here are the core functional criteria to evaluate:</p>
+                <div style="margin-bottom: 24px;">
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-check">✓</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Grip Depth &amp; Finger Clearance:</span> Minimum 20mm&ndash;25mm finger space behind the handle for effortless pull with wet or soapy hands.
+                        </div>
+                    </div>
 
-                <ul>
-                    <li><strong>Grip and Comfort:</strong> The handle should have soft, chamfered edges with ample finger clearance (minimum 20mm to 25mm finger space) so opening heavy, loaded pots-and-pans drawers requires minimal effort.</li>
-                    <li><strong>Material Quality &amp; Zero Flex:</strong> Handles should be machined from solid aerospace-grade 6063-T5 virgin aluminium. Hollow or thin zinc handles can bend or loosen under continuous daily strain.</li>
-                    <li><strong>Surface Treatment &amp; Ease of Maintenance:</strong> Kitchen surfaces are continually exposed to moisture, airborne grease, spices, and cleaning detergents. 15&mu; multi-tank electrochemical anodizing prevents tarnishing, peeling, and corrosion.</li>
-                    <li><strong>Installation Compatibility:</strong> Ensure screw hole centers (CTC) and bolt depths match your shutter core material (MDF, HDHMR, or marine plywood) without stripping the wood fibers.</li>
-                    <li><strong>Durability:</strong> Choose solid hardware backed by official manufacturer warranties that withstand thousands of operational cycles without wobbling.</li>
-                </ul>
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-check">✓</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Zero-Flex 6063-T5 Virgin Alloy:</span> 100% solid aerospace-grade aluminium that never flexes, snaps, or bends under heavy 30kg drawer loads.
+                        </div>
+                    </div>
+
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-check">✓</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">15&mu; Electrochemical Anodizing:</span> Deep-tank sealed surface treatment that is totally immune to turmeric stains, cooking oils, and cleaning chemicals.
+                        </div>
+                    </div>
+
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-check">✓</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Smooth Chamfered Edges:</span> Micro-milled CNC radius edges so you never feel sharp corners during hurried cooking.
+                        </div>
+                    </div>
+
+                    <div class="bullet-item-box">
+                        <span class="bullet-icon-check">✓</span>
+                        <div class="bullet-content-wrap">
+                            <span class="bullet-title-lead">Thread Integrity:</span> Precision machine-tapped screw sockets that never loosen or strip over 50,000+ open/close cycles.
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Section 6 -->
-                <h2 id="section-6-matching-handles-colors-materials">6. Matching Kitchen Handles With Cabinet Colours and Materials</h2>
-                <p>One of the most effective ways to elevate kitchen aesthetics is to coordinate hardware finishes with cabinet colours and surrounding worktop materials. Below is an architectural pairing guide developed by KUNETT Hardware:</p>
+                <div class="section-header-wrap" id="section-6-matching-handles-colors-materials">
+                    <span class="section-num-badge">06</span>
+                    <h2 class="section-h2-title">Quick Pairing Matrix: Cabinet Colors &amp; Handle Finishes</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Scan the matrix below to identify the ideal handle finish for your cabinetry:
+                </p>
 
-                <!-- Specification Table -->
-                <div style="overflow-x: auto; margin: 28px 0;">
+                <div style="overflow-x: auto; margin: 16px 0 28px 0;">
                     <table style="width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; background: #FFFFFF; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.04);">
                         <thead>
                             <tr style="background: var(--obsidian); color: #FFFFFF;">
-                                <th style="padding: 14px 16px; font-weight: 700;">Cabinet Finish</th>
-                                <th style="padding: 14px 16px; font-weight: 700;">Recommended Handle Finish</th>
-                                <th style="padding: 14px 16px; font-weight: 700;">Visual Style &amp; Mood</th>
-                                <th style="padding: 14px 16px; font-weight: 700;">Recommended KUNETT Collection</th>
+                                <th style="padding: 12px 16px; font-weight: 700;">Cabinet Color</th>
+                                <th style="padding: 12px 16px; font-weight: 700;">Best Handle Finish</th>
+                                <th style="padding: 12px 16px; font-weight: 700;">Design Result</th>
+                                <th style="padding: 12px 16px; font-weight: 700;">Matching KUNETT Series</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr style="border-bottom: 1px solid #E5E7EB;">
-                                <td style="padding: 14px 16px; font-weight: 600; color: #1F2937;">Matte White / Off-White</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Matte Black or Dark Titanium</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Clean, bold Scandinavian contrast</td>
-                                <td style="padding: 14px 16px;"><a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">200 Series (Models 201, 204)</a></td>
+                                <td style="padding: 12px 16px; font-weight: 600; color: #1F2937;">⚪ White / Off-White</td>
+                                <td style="padding: 12px 16px; color: #111111; font-weight: 600;">Matte Black / Dark Titanium</td>
+                                <td style="padding: 12px 16px; color: #4B5563;">High-contrast modern look</td>
+                                <td style="padding: 12px 16px;"><a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">200 Series (Model 201)</a></td>
                             </tr>
                             <tr style="border-bottom: 1px solid #E5E7EB; background: #F9FAFB;">
-                                <td style="padding: 14px 16px; font-weight: 600; color: #1F2937;">Natural Walnut / Dark Wood</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Brushed Gold or Champagne</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Warm, opulent mid-century luxury</td>
-                                <td style="padding: 14px 16px;"><a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">300 Series (Models 301, 311)</a></td>
+                                <td style="padding: 12px 16px; font-weight: 600; color: #1F2937;">🪵 Natural Walnut / Oak</td>
+                                <td style="padding: 12px 16px; color: #D4AF37; font-weight: 600;">Brushed Gold / Champagne</td>
+                                <td style="padding: 12px 16px; color: #4B5563;">Warm mid-century luxury</td>
+                                <td style="padding: 12px 16px;"><a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">300 Series (Model 301)</a></td>
                             </tr>
                             <tr style="border-bottom: 1px solid #E5E7EB;">
-                                <td style="padding: 14px 16px; font-weight: 600; color: #1F2937;">Cool Grey / Charcoal</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Satin Stainless / Silver Anodized</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Timeless, high-tech architectural feel</td>
-                                <td style="padding: 14px 16px;"><a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">200 Series (Models 206, 210)</a></td>
+                                <td style="padding: 12px 16px; font-weight: 600; color: #1F2937;">🌫️ Cool Grey / Charcoal</td>
+                                <td style="padding: 12px 16px; color: #4B5563; font-weight: 600;">Satin Stainless / Silver</td>
+                                <td style="padding: 12px 16px; color: #4B5563;">Timeless architectural calm</td>
+                                <td style="padding: 12px 16px;"><a href="aluminium-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">200 Series (Model 206)</a></td>
                             </tr>
                             <tr style="border-bottom: 1px solid #E5E7EB; background: #F9FAFB;">
-                                <td style="padding: 14px 16px; font-weight: 600; color: #1F2937;">Cashmere / Beige / Taupe</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Rose Gold or Soft Bronze</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Sophisticated, calming interior elegance</td>
-                                <td style="padding: 14px 16px;"><a href="wardrobe-counsil-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">400 Series (Models 401, 404)</a></td>
+                                <td style="padding: 12px 16px; font-weight: 600; color: #1F2937;">🥯 Beige / Cashmere</td>
+                                <td style="padding: 12px 16px; color: #B76E79; font-weight: 600;">Rose Gold / Warm Bronze</td>
+                                <td style="padding: 12px 16px; color: #4B5563;">Soft, calming sophistication</td>
+                                <td style="padding: 12px 16px;"><a href="wardrobe-counsil-handles.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">400 Series (Model 401)</a></td>
                             </tr>
                             <tr>
-                                <td style="padding: 14px 16px; font-weight: 600; color: #1F2937;">Dark Navy / Anthracite</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Aluminium Continuous Profiles</td>
-                                <td style="padding: 14px 16px; color: #4B5563;">Monolithic, streamlined minimalism</td>
-                                <td style="padding: 14px 16px;"><a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">300 Series Edge Profiles</a></td>
+                                <td style="padding: 12px 16px; font-weight: 600; color: #1F2937;">⚫ Navy / Anthracite</td>
+                                <td style="padding: 12px 16px; color: #1F2937; font-weight: 600;">Aluminium Edge Profiles</td>
+                                <td style="padding: 12px 16px; color: #4B5563;">Monolithic seamless minimalism</td>
+                                <td style="padding: 12px 16px;"><a href="aluminium-handle-profile.html" style="color: var(--obsidian); font-weight: 600; text-decoration: underline;">300 Series (Model 311)</a></td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <p>However, matching does not always mean choosing identical colours. Sometimes, a carefully selected contrast &mdash; such as deep matte black handles against warm fluted oak &mdash; makes a kitchen significantly more visually interesting. The goal is to establish harmony between cabinets, countertops, backsplashes, and hardware accents.</p>
-
                 <!-- Section 7 -->
-                <h2 id="section-7-common-mistakes-to-avoid">7. Common Mistakes to Avoid When Planning Kitchen Interior Design</h2>
-                <p>Even a well-budgeted kitchen can lose its visual appeal when small hardware decisions are overlooked. Here are the five most frequent mistakes to avoid:</p>
+                <div class="section-header-wrap" id="section-7-common-mistakes-to-avoid">
+                    <span class="section-num-badge">07</span>
+                    <h2 class="section-h2-title">5 Costly Mistakes to Avoid</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Keep these 5 rules in mind to avoid expensive rework during installation:
+                </p>
 
-                <div style="display: flex; flex-direction: column; gap: 14px; margin: 24px 0;">
-                    <div style="padding: 16px 20px; background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px;">
-                        <strong style="color: #92400E; font-size: 14px; display: block; margin-bottom: 4px;">1. Selecting Handles Only at the End</strong>
-                        <p style="margin: 0; font-size: 13px; color: #78350F; line-height: 1.5;">Treating hardware as an afterthought forces you into surface-mounted designs and rules out continuous edge profiles or concealed counsils that require factory shutter routing.</p>
+                <div>
+                    <div class="mistake-box">
+                        <div class="mistake-title">❌ Mistake 1: Leaving Handles Until After Shutter Fabrication</div>
+                        <p class="mistake-fix"><strong>Fix:</strong> Decide profile styles before CNC shutter cutting so edge rebates and clearances are routed in the factory.</p>
                     </div>
 
-                    <div style="padding: 16px 20px; background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px;">
-                        <strong style="color: #92400E; font-size: 14px; display: block; margin-bottom: 4px;">2. Ignoring Cabinet Proportions</strong>
-                        <p style="margin: 0; font-size: 13px; color: #78350F; line-height: 1.5;">Installing a small 4-inch handle on a 36-inch wide pot drawer looks undersized and causes uneven pulling stress on drawer runners.</p>
+                    <div class="mistake-box">
+                        <div class="mistake-title">❌ Mistake 2: Undersized Pulls on Wide Drawers</div>
+                        <p class="mistake-fix"><strong>Fix:</strong> A 4" handle on a 36" drawer looks disproportionate and strains drawer runners. Use minimum 10" to 16" pulls or edge profiles.</p>
                     </div>
 
-                    <div style="padding: 16px 20px; background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px;">
-                        <strong style="color: #92400E; font-size: 14px; display: block; margin-bottom: 4px;">3. Prioritizing Aesthetics Over Ergonomics</strong>
-                        <p style="margin: 0; font-size: 13px; color: #78350F; line-height: 1.5;">Ultra-thin sharp handles might look dramatic in magazines, but sharp corners can cause discomfort during intense everyday cooking.</p>
+                    <div class="mistake-box">
+                        <div class="mistake-title">❌ Mistake 3: Choosing Looks Over Ergonomic Comfort</div>
+                        <p class="mistake-fix"><strong>Fix:</strong> Avoid sharp unchamfered metal strips. Verify hands can grip securely without scraping fingernails or knuckles.</p>
                     </div>
 
-                    <div style="padding: 16px 20px; background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px;">
-                        <strong style="color: #92400E; font-size: 14px; display: block; margin-bottom: 4px;">4. Mixing Too Many Unrelated Finishes</strong>
-                        <p style="margin: 0; font-size: 13px; color: #78350F; line-height: 1.5;">Using chrome on upper cabinets, brass on the island, and black on the pantry creates visual chaos. Stick to 1 primary finish or a deliberate 2-finish complementary palette.</p>
+                    <div class="mistake-box">
+                        <div class="mistake-title">❌ Mistake 4: Mixing 3+ Metallic Hardware Finishes</div>
+                        <p class="mistake-fix"><strong>Fix:</strong> Stick to 1 dominant metal finish across all cabinetry, matching your faucet or light fixtures.</p>
                     </div>
 
-                    <div style="padding: 16px 20px; background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px;">
-                        <strong style="color: #92400E; font-size: 14px; display: block; margin-bottom: 4px;">5. Overlooking Shutter Clearances at Corners</strong>
-                        <p style="margin: 0; font-size: 13px; color: #78350F; line-height: 1.5;">In L-shaped or U-shaped modular kitchens, handles placed near corners can collide when opening adjacent drawers if corner fillers are insufficiently sized.</p>
+                    <div class="mistake-box">
+                        <div class="mistake-title">❌ Mistake 5: Neglecting Corner Filler Clearances</div>
+                        <p class="mistake-fix"><strong>Fix:</strong> Ensure corner fillers leave at least 45mm&ndash;50mm space so handles don't collide in L-shaped kitchens.</p>
                     </div>
                 </div>
 
                 <!-- Section 8 -->
-                <h2 id="section-8-better-modular-kitchen">8. Creating a Better Modular Kitchen Through Thoughtful Hardware Selection</h2>
-                <p>A successful modular kitchen project involves more than selecting laminate colours and deciding where appliances should sit. It requires close coordination between interior designers, architects, furniture manufacturers, and precision hardware fabricators.</p>
-
-                <p>Hardware selection should ideally happen while the kitchen layout and cabinet elevation concepts are being developed. This gives designers an opportunity to explore different handle profiles, finishes, dimensions, and mounting details before shutter manufacturing begins.</p>
-
-                <p>Aluminium profile handles, concealed handles, and contemporary solid hardware offer distinct possibilities for modern kitchen interior design. Exploring these options early helps create furniture that is not only visually stunning but also ergonomic, durable, and practical for daily family life.</p>
-
-                <!-- Conclusion -->
-                <h2 id="section-conclusion">Conclusion: Great Kitchen Interior Design Begins With the Right Details</h2>
-                <p>A beautiful kitchen is the result of thoughtful decisions. From cabinet layouts and material selection to lighting and hardware, every element contributes to the final living experience.</p>
-
-                <p>Kitchen handles may appear small compared with large countertop slabs and tall cabinetry banks, but their contribution to furniture aesthetics, ergonomics, and tactile luxury should never be underestimated.</p>
-
-                <p>The next time you plan a kitchen interior design project, don't leave hardware selection until the final stage. Consider handles alongside your cabinet design, explore different anodized finishes, and choose options that complement your architectural vision.</p>
-
-                <p style="font-size: 16px; font-weight: 600; color: var(--obsidian); line-height: 1.6; margin-top: 24px; padding: 20px; background: #F8F9FA; border-left: 4px solid #D4AF37; border-radius: 8px;">
-                    Because sometimes, the difference between an ordinary kitchen and a thoughtfully designed kitchen lies in the smallest details. At <strong>KUNETT Hardware</strong>, we believe that great kitchen design is not just about the furniture you create, but also about the details that bring it together.
+                <div class="section-header-wrap" id="section-8-better-modular-kitchen">
+                    <span class="section-num-badge">08</span>
+                    <h2 class="section-h2-title">Creating Better Modular Kitchens with KUNETT</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Great modular kitchen manufacturing requires seamless synergy between interior designers, OEM factories, and precision hardware fabricators:
                 </p>
 
+                <div class="scan-card-grid">
+                    <div class="scan-card">
+                        <h4 class="scan-card-title">🏭 Direct Factory Sourcing</h4>
+                        <p class="scan-card-desc">Manufactured in Rajkot, Gujarat using zero-scrap 6063-T5 virgin aluminium with batch-to-batch anodizing consistency.</p>
+                    </div>
+                    <div class="scan-card">
+                        <h4 class="scan-card-title">📏 Custom Profile Cutting</h4>
+                        <p class="scan-card-desc">Continuous J and Gola profiles supplied in custom blade-cut lengths up to 3 meters, pre-notched for instant cabinet installation.</p>
+                    </div>
+                    <div class="scan-card">
+                        <h4 class="scan-card-title">📦 Wholesale Supply Across India</h4>
+                        <p class="scan-card-desc">Supplying modular kitchen factories, hardware dealers, and interior contractors with rapid dispatch and guaranteed tolerances.</p>
+                    </div>
+                </div>
+
+                <!-- Conclusion -->
+                <div class="section-header-wrap" id="section-conclusion">
+                    <span class="section-num-badge">✓</span>
+                    <h2 class="section-h2-title">Conclusion: Great Kitchen Design Starts in the Details</h2>
+                </div>
+                <p style="font-size: 14px; line-height: 1.6; color: #4B5563; margin-bottom: 16px;">
+                    Kitchen handles may represent a small percentage of your overall interior budget, but they deliver <strong>100% of the everyday tactile impression</strong> of your home.
+                </p>
+
+                <div style="padding: 20px; background: #FAF9F6; border-left: 4px solid #D4AF37; border-radius: 12px; margin-bottom: 36px;">
+                    <p style="margin: 0; font-size: 14px; font-weight: 600; color: var(--obsidian); line-height: 1.6;">
+                        Next time you plan a kitchen interior design project, treat handles as an essential architectural feature from day one. Select the right profile, coordinate your finishes, and insist on solid precision hardware.
+                    </p>
+                </div>
+
                 <!-- Author Bio Card -->
-                <div class="author-card" style="margin-top: 48px; padding: 28px; background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 16px; display: flex; gap: 20px; align-items: flex-start;">
+                <div class="author-card" style="margin-top: 36px; padding: 24px; background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 16px; display: flex; gap: 18px; align-items: flex-start;">
                     <div>
-                        <h3 style="margin: 0 0 6px 0; font-size: 18px; font-weight: 700; color: var(--obsidian);">Rishabh Virani</h3>
-                        <div style="font-size: 12px; font-weight: 600; color: #4B5563; margin-bottom: 10px;">Product Design &bull; KUNETT Hardware &bull; Harikrushna Enterprise</div>
+                        <h3 style="margin: 0 0 6px 0; font-size: 17px; font-weight: 700; color: var(--obsidian);">Rishabh Virani</h3>
+                        <div style="font-size: 12px; font-weight: 600; color: #4B5563; margin-bottom: 8px;">Product Design &bull; KUNETT Hardware &bull; Harikrushna Enterprise</div>
                         <p class="author-card-bio" style="margin: 0; font-size: 13px; line-height: 1.6; color: #4B5563;">
-                            Rishabh works closely with interior designers, modular kitchen manufacturers, and architects across India, advising on precision 6063-T5 aluminium profiles, custom anodized finishes, and functional hardware ergonomics for modern residential and commercial interiors.
+                            Rishabh works closely with modular kitchen manufacturers, interior designers, and architects across India, advising on precision 6063-T5 aluminium profiles, custom finishes, and functional hardware ergonomics.
                         </p>
-                        <div style="margin-top: 14px;">
-                            <a href="https://wa.me/919924637640?text=Hello%20Rishabh,%20I%20read%20your%20article%20on%20Kitchen%20Interior%20Design%20and%20would%20like%20to%20consult%20on%20hardware%20selection." target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #15803d; text-decoration: none;">
+                        <div style="margin-top: 12px;">
+                            <a href="https://wa.me/919924637640?text=Hello%20Rishabh,%20I%20am%20consulting%20on%20a%20kitchen%20interior%20design%20project%20and%20need%20hardware%20recommendations." target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #15803d; text-decoration: none;">
                                 <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.12.553 4.192 1.604 6.015L.302 24l6.108-1.6c1.764.957 3.754 1.464 5.62 1.464 6.646 0 12.031-5.385 12.031-12.031S18.677 0 12.031 0z"/></svg>
-                                <span>Consult with Hardware Specialists on WhatsApp &rarr;</span>
+                                <span>Consult with Technical Specialists on WhatsApp &rarr;</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Related Product Collections -->
-                <div style="margin-top: 48px; padding-top: 36px; border-top: 1px solid #E5E7EB;">
-                    <h3 style="font-size: 18px; font-weight: 700; color: var(--obsidian); margin-bottom: 16px;">Explore Matching KUNETT Collections for Kitchens</h3>
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+                <div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid #E5E7EB;">
+                    <h3 style="font-size: 17px; font-weight: 700; color: var(--obsidian); margin-bottom: 16px;">Matching KUNETT Hardware Collections</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;">
                         <a href="aluminium-handles.html" style="padding: 16px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; text-decoration: none; color: inherit; transition: all 0.2s ease;">
                             <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #D4AF37;">200 Series</span>
                             <h4 style="margin: 4px 0 6px 0; font-size: 14px; font-weight: 700; color: var(--obsidian);">Solid Cabinet Handles</h4>
-                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">Precision CNC-machined solid aluminium pulls for kitchen base units &amp; drawers.</p>
+                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">CNC-machined solid aluminium pulls for kitchen base cabinets &amp; drawers.</p>
                         </a>
                         <a href="aluminium-handle-profile.html" style="padding: 16px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; text-decoration: none; color: inherit; transition: all 0.2s ease;">
                             <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #D4AF37;">300 Series</span>
                             <h4 style="margin: 4px 0 6px 0; font-size: 14px; font-weight: 700; color: var(--obsidian);">Aluminium Profile Handles</h4>
-                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">Continuous edge-mounted J and Gola profiles for clean minimalist modular lines.</p>
+                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">Continuous edge-mounted J and Gola profiles for clean modular cabinet lines.</p>
                         </a>
                         <a href="wardrobe-counsil-handles.html" style="padding: 16px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; text-decoration: none; color: inherit; transition: all 0.2s ease;">
                             <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #D4AF37;">400 Series</span>
                             <h4 style="margin: 4px 0 6px 0; font-size: 14px; font-weight: 700; color: var(--obsidian);">Concealed Counsil Handles</h4>
-                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">Flush recessed handles for handleless pantry units and integrated shutters.</p>
+                            <p style="margin: 0; font-size: 12px; color: #6B7280; line-height: 1.4;">Flush recessed handles for modern pantry units and integrated shutters.</p>
                         </a>
                     </div>
                 </div>
