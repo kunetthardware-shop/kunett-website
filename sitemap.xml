@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kunetthardware.com/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://kunetthardware.com/blog.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -190,6 +190,17 @@
       <image:loc>https://kunetthardware.com/assets/blog_wardrobe.jpg</image:loc>
       <image:title>How to Choose the Right Aluminium Handle for Your Wardrobe</image:title>
       <image:caption>Expert interior designer sizing and finish guide for full-height sliding and swing wardrobe doors</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kunetthardware.com/kitchen-interior-design-right-cabinet-handles.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://kunetthardware.com/assets/blog_kitchen_interior_design.jpg</image:loc>
+      <image:title>Kitchen Interior Design: The Importance of Choosing the Right Handles</image:title>
+      <image:caption>Modern kitchen interior design guide on selecting the right cabinet handles for aesthetics and functionality</image:caption>
     </image:image>
   </url>
 </urlset>
