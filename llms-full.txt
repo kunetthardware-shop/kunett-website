@@ -48,11 +48,19 @@ Founded by Sanjay Patel, KUNETT specializes in precision-machined 6063-T5 virgin
 - Design: Solid machined geometric knobs (cylindrical, square, knurled, conical) in a unified standard 2-inch size.
 - Applications: Vanity drawers, bathroom cabinets, bedside tables, luxury credenzas.
 
-### 600 Series: Architectural Aluminium G Profile Handles
-- Models: 601, 602, 603, 604, 605, 606, 607, 608 (8 architectural G-profile models).
+### 600 Series: Architectural Aluminium Profiles
+- Models (8 total, 10 Ft continuous length):
+  - 601: G Profile
+  - 602: G Profile
+  - 603: 45 MM Profile with Bindi
+  - 604: L Gola Profile
+  - 605: C Gola Profile
+  - 606: 45 MM Profile
+  - 607: 68 MM Profile
+  - 608: J Section
 - Standard Length: 10 Ft continuous profile.
 - Finishes: Black, Grey, Rose Gold, and Gold (15-micron electrochemical anodizing).
-- Applications: Handle-less modular kitchens, tall pantry shutters, wardrobe doors, and linear architectural cabinetry.
+- Applications: Handle-less modular kitchens, gola drawer channels, 45mm/68mm shutter frames, pantry units, and linear architectural cabinetry.
 
 ## 4. Metallurgy, Finishing & Quality Standards
 - Virgin Billet Metallurgy: KUNETT manufactures exclusively from primary 6063-T5 virgin aluminium billets. The factory rejects contaminated recycled scrap ingots, ensuring zero iron impurities, zero internal voids, and zero risk of snapping under screw tension.

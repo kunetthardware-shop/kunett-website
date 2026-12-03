@@ -17,7 +17,7 @@
 - [Concealed Wardrobe Counsil Handles (400 Series)](https://kunetthardware.com/wardrobe-counsil-handles.html): Flush deep-recess concealed handles for 7ft to 9ft wardrobe panels.
 - [Sliding Wardrobe Handles (450 Series)](https://kunetthardware.com/sliding-wardrobe-handles.html): Zero-clearance flush sliding door handles preventing shutter collisions.
 - [Solid Aluminium Cabinet Knobs (500 Series)](https://kunetthardware.com/cabinet-knobs.html): Minimalist solid geometric knobs for vanities and dressers.
-- [Aluminium G Profile Handles (600 Series)](https://kunetthardware.com/g-profile-handles.html): Continuous 10 Ft architectural G-profile channels (Models 601-608) in Black, Grey, Rose Gold, and Gold.
+- [Aluminium Profiles (600 Series)](https://kunetthardware.com/g-profile-handles.html): Continuous 10 Ft profiles (Models 601-608: G Profile, 45 MM Profile with Bindi, L Gola, C Gola, 45 MM Profile, 68 MM Profile, J Section) in Black, Grey, Rose Gold, and Gold.
 
 ## Company Information
 - [About Us](https://kunetthardware.com/about.html): Company history, Sanjay Patel founder background, and Rajkot manufacturing plant.
