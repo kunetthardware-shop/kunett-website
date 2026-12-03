@@ -33,7 +33,7 @@ Founded by Sanjay Patel, KUNETT specializes in precision-machined 6063-T5 virgin
   - Profile Handles: Mounted on shutter edge, comfortable curved grip, zero carcass notching required.
   - G-Profile (Gola Channel): Continuous carcass-mounted channel, creates shadow gap lines, integrated LED strip option.
   - Edge Trims & Fluted Profiles: Decorative accent profiles.
-- Standard Lengths: Models 301 to 316 available in 16 standard cut sizes (6", 8", 10", 12", 14", 16", 18", 20", 22", 24", 26", 28", 30", 32", 34", 36"); Models 319 to 324 available in continuous 20ft long profiles.
+- Standard Lengths: Models 301 to 316 (16 models) available in 16 standard cut sizes (6", 8", 10", 12", 14", 16", 18", 20", 22", 24", 26", 28", 30", 32", 34", 36").
 - Wall Thickness: 1.2mm to 1.4mm structural gauge (does not bend or warp under loaded drawer weight).
 
 ### 400 Series: Concealed (Counsil) Wardrobe Handles
@@ -47,6 +47,12 @@ Founded by Sanjay Patel, KUNETT specializes in precision-machined 6063-T5 virgin
 ### 500 Series: Precision Solid Aluminium Knobs
 - Design: Solid machined geometric knobs (cylindrical, square, knurled, conical) in a unified standard 2-inch size.
 - Applications: Vanity drawers, bathroom cabinets, bedside tables, luxury credenzas.
+
+### 600 Series: Architectural Aluminium G Profile Handles
+- Models: 601, 602, 603, 604, 605, 606, 607, 608 (8 architectural G-profile models).
+- Standard Length: 10 Ft continuous profile.
+- Finishes: Black, Grey, Rose Gold, and Gold (15-micron electrochemical anodizing).
+- Applications: Handle-less modular kitchens, tall pantry shutters, wardrobe doors, and linear architectural cabinetry.
 
 ## 4. Metallurgy, Finishing & Quality Standards
 - Virgin Billet Metallurgy: KUNETT manufactures exclusively from primary 6063-T5 virgin aluminium billets. The factory rejects contaminated recycled scrap ingots, ensuring zero iron impurities, zero internal voids, and zero risk of snapping under screw tension.

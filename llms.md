@@ -13,10 +13,11 @@
 
 ## Product Categories
 - [Solid Aluminium Handles (200 Series)](https://kunetthardware.com/aluminium-handles.html): Heavy-duty solid pull handles for kitchen drawers and wardrobe shutters. Sizes: 96mm, 128mm, 160mm, 192mm, 224mm, 288mm, 320mm, 450mm, 600mm, 900mm, 1200mm.
-- [Aluminium Handle Profile Systems (300 Series)](https://kunetthardware.com/aluminium-handle-profile.html): Continuous edge-mounted J-pull and Gola G-profiles, custom blade-cut up to 3 meters (10 feet).
+- [Aluminium Handle Profile Systems (300 Series)](https://kunetthardware.com/aluminium-handle-profile.html): Precision edge-mounted cabinet profiles in 16 cut sizes (6" to 36").
 - [Concealed Wardrobe Counsil Handles (400 Series)](https://kunetthardware.com/wardrobe-counsil-handles.html): Flush deep-recess concealed handles for 7ft to 9ft wardrobe panels.
 - [Sliding Wardrobe Handles (450 Series)](https://kunetthardware.com/sliding-wardrobe-handles.html): Zero-clearance flush sliding door handles preventing shutter collisions.
 - [Solid Aluminium Cabinet Knobs (500 Series)](https://kunetthardware.com/cabinet-knobs.html): Minimalist solid geometric knobs for vanities and dressers.
+- [Aluminium G Profile Handles (600 Series)](https://kunetthardware.com/g-profile-handles.html): Continuous 10 Ft architectural G-profile channels (Models 601-608) in Black, Grey, Rose Gold, and Gold.
 
 ## Company Information
 - [About Us](https://kunetthardware.com/about.html): Company history, Sanjay Patel founder background, and Rajkot manufacturing plant.
