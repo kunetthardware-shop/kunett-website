@@ -51,7 +51,7 @@ Founded by Sanjay Patel, KUNETT specializes in precision-machined 6063-T5 virgin
 ### 600 Series: Architectural Aluminium Profiles
 - Models (8 total, 10 Ft continuous length):
   - 601: G Profile
-  - 602: G Profile
+  - 602: Code 602 G EndCap
   - 603: 45 MM Profile with Bindi
   - 604: L Gola Profile
   - 605: C Gola Profile
